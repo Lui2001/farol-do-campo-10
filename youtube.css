@@ -1,0 +1,148 @@
+.hero-youtube{
+    padding:70px 20px;
+    background:var(--bg);
+}
+
+.capa-youtube{
+    width:100%;
+    max-width:950px;
+    display:block;
+    margin:auto;
+    border-radius:22px;
+    border:2px solid var(--border-warm);
+    box-shadow:0 20px 50px rgba(90,60,20,.15);
+}
+
+.hero-texto{
+    max-width:900px;
+    margin:40px auto 0;
+    text-align:center;
+}
+
+.categoria{
+    color:var(--wheat);
+    letter-spacing:3px;
+    text-transform:uppercase;
+    font-size:12px;
+    font-weight:700;
+}
+
+.hero-texto h1{
+    margin-top:15px;
+    font-family:'Lora',serif;
+    font-size:48px;
+    color:var(--moss-dark);
+}
+
+.hero-texto p{
+    margin-top:20px;
+    color:var(--text-mid);
+    font-size:18px;
+    line-height:1.8;
+}
+
+#artigo{
+    background:var(--bg2);
+    padding:90px 20px;
+}
+
+.artigo-card{
+    max-width:900px;
+    margin:auto;
+    background:var(--card);
+    padding:50px;
+    border-radius:24px;
+    border:1px solid var(--border-warm);
+    box-shadow:0 10px 35px rgba(90,60,20,.08);
+}
+
+.artigo-card p{
+    margin-bottom:28px;
+    font-size:18px;
+    line-height:2;
+    color:var(--text-mid);
+    text-align:justify;
+}
+
+.artigo-card blockquote{
+    margin-top:30px;
+    padding:25px;
+    border-left:5px solid var(--wheat);
+    background:var(--bg);
+    font-family:'Lora',serif;
+    font-size:28px;
+    color:var(--moss-dark);
+    font-style:italic;
+}
+
+#canal{
+    padding:100px 20px;
+    background:var(--bg);
+    text-align:center;
+}
+
+#canal h2{
+    font-family:'Lora',serif;
+    color:var(--moss-dark);
+    font-size:42px;
+    margin-top:15px;
+    margin-bottom:40px;
+}
+
+.video-box{
+    max-width:900px;
+    margin:auto;
+    background:var(--card);
+    padding:25px;
+    border-radius:20px;
+    border:1px solid var(--border-warm);
+    box-shadow:0 10px 30px rgba(90,60,20,.08);
+}
+
+.video-box iframe{
+    width:100%;
+    height:500px;
+    border:none;
+    border-radius:12px;
+}
+
+footer{
+    background:var(--moss-dark);
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+footer h3{
+    font-family:'Lora',serif;
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+footer p{
+    opacity:.8;
+}
+
+@media(max-width:768px){
+
+    .hero-texto h1{
+        font-size:34px;
+    }
+
+    .artigo-card{
+        padding:30px;
+    }
+
+    .artigo-card p{
+        font-size:16px;
+    }
+
+    .artigo-card blockquote{
+        font-size:22px;
+    }
+
+    .video-box iframe{
+        height:300px;
+    }
+
+}
